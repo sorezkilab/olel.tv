@@ -544,3 +544,14 @@ a:hover { text-decoration-style: wavy; }
 .next-text p { max-width: 32rem; }
 .next .soon { margin-top: .4rem; }
 @media (prefers-reduced-motion: reduce) { .yt { transition: none; } }
+
+/* phones: logo on its own row above the menu, so the menu never squeezes it */
+.logo { flex-shrink: 0; }
+@media (max-width: 34rem) {
+  .site-header .wrap { flex-direction: column; gap: .35rem; }
+  .home .hero-copy { margin-top: 3.6rem; }
+  .home .sun { top: 7.6rem; right: .6rem; width: 66px; }
+}
+/* one language only: the button lines up with the text */
+.next .watch { margin-top: 1rem; }
+.next .watch-links { justify-content: flex-start; }
