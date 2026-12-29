@@ -287,6 +287,7 @@ a:hover { text-decoration-style: wavy; }
 
 .episodes { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 1.6rem; }
 @media (min-width: 40rem) { .episodes { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 40rem) { .ep5 { grid-column: 1 / -1; width: calc(50% - .9rem); justify-self: center; } }
 @media (min-width: 62rem) { .episodes { gap: 1.8rem; max-width: 56rem; margin-inline: auto; } }
 .ep article {
   height: 100%; background: var(--paper); border: 3px solid var(--ink); border-radius: 28px; padding: 10px;
